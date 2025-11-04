@@ -10,9 +10,9 @@ def print_board():
     print("\n")
 def check_winner(player):
     win_conditions = [
-        (0, 1, 2), (3, 4, 5), (6, 7, 8),  # rows
-        (0, 3, 6), (1, 4, 7), (2, 5, 8),  # columns
-        (0, 4, 8), (2, 4, 6)              # diagonals
+        (0, 1, 2), (3, 4, 5), (6, 7, 8),  
+        (0, 3, 6), (1, 4, 7), (2, 5, 8),  
+        (0, 4, 8), (2, 4, 6)              
     ]
     for a, b, c in win_conditions:
         if board[a] == board[b] == board[c] == player:
@@ -43,5 +43,4 @@ def play_game():
             print("It's a draw!")
             break
         current_player = "O" if current_player == "X" else "X"
-# Start the game
 play_game()
